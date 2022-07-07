@@ -4,6 +4,12 @@ MVP Features:
 * Admin can search for a particular item/Vehikl Member
 * Admin can view the history of “transactions” (for both an item and a Vehikl Member)
 
+| Page           | User                  | Admin                        |
+|----------------|-----------------------|------------------------------|
+| Inventory List | Read, Borrow          | CUD, filter by Vehikl member |
+| Inventory Item | Read, Borrow, Release | UD, view borrowing history   |
+| My Parts       | Read, Release         |                              |
+
 Post-MVP Fetaures:
 * Vehikl Member can scan a QR code on an item to log a “transaction”
 * Vehikl Member would be restricted to take only a certain number of items of each category (only 1 chair)
