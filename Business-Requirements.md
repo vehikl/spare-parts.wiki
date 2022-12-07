@@ -1,0 +1,8 @@
+- [x] Users can borrow an item from the Inventory.
+- [x] Users can see all of their borrowed items.
+- [x] Users can search for an item.
+- [x] Users can filter items by one or more item type(s).
+- [x] Users can add new items. (temporary)
+- [x] Admins can modify items.
+- [x] Admins can filter items by one or more borrower(s).
+- [x] Admins can see ALL items (both borrowed and available).
