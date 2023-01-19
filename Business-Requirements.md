@@ -6,9 +6,9 @@
 - [x] Users can add new items. [temporary]
   - [x] id
   - [x] type
-  - [ ] name
-  - [ ] description
-  - [ ] storage location (a place where the item is usually stored when not borrowed)
+  - [x] name
+  - [x] description
+  - [x] storage location (a place where the item is usually stored when not borrowed)
   - [ ] private/public (Admin only feature)
 
 Admins can do everything that a User can, but also:
