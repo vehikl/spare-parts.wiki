@@ -9,7 +9,7 @@
   - [x] name
   - [x] description
   - [x] storage location (a place where the item is usually stored when not borrowed)
-  - [ ] private/public (Admin only feature)
+  - [x] private/public (Admin only feature)
 
 Admins can do everything that a User can, but also:
 - [x] Admins can modify items.
