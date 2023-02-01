@@ -1,5 +1,7 @@
 - [x] Users can borrow an item from the Inventory.
-  - [ ] If one or more borrowing rule(s) is not met, a User can't borrow an item. Instead, they can request approval from an Admin.
+  - [x] If one or more borrowing rule(s) is not met, a User can't borrow an item.
+- [ ] Users can submit a borrowing request for an item they can't borrow.
+- [ ] Users can view their outstanding/past borrowing requests
 - [x] Users can see all of their borrowed items.
 - [x] Users can search for an item.
 - [x] Users can filter items by one or more item type(s).
@@ -18,8 +20,8 @@ Admins can do everything that a User can, but also:
 - [x] Admins can assign items to users.
 - [ ] Admins can see incoming borrowing requests.
   - [ ] Admins can accept/deny borrowing requests.
-- [ ] Admins can configure borrowing rules.
-  - [ ] Admins can specify how many items of a certain type Users are allowed to borrow without approval.
+- [x] Admins can configure borrowing rules.
+  - [x] Admins can specify how many items of a certain type Users are allowed to borrow without approval.
 - [ ] Admins can CRUD item types.
 - [ ] Admins can CRUD storage locations.
 - [ ] Admins can see borrowing reports [need more info]
