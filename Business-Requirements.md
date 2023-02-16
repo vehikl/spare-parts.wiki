@@ -12,6 +12,7 @@
   - [x] description
   - [x] storage location (a place where the item is usually stored when not borrowed)
   - [x] private/public (Admin only feature)
+- [ ] Users can scan QR codes on physical items to borrow/release them
 
 Admins can do everything that a User can, but also:
 - [x] Admins can modify items.
@@ -20,6 +21,7 @@ Admins can do everything that a User can, but also:
 - [x] Admins can assign items to users.
 - [ ] Admins can see incoming borrowing requests.
   - [ ] Admins can accept/deny borrowing requests.
+- [ ] Admins can print QR codes for an item
 - [x] Admins can configure borrowing rules.
   - [x] Admins can specify how many items of a certain type Users are allowed to borrow without approval.
 - [ ] Admins can CRUD item types.
