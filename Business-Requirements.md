@@ -21,7 +21,7 @@ Admins can do everything that a User can, but also:
 - [x] Admins can assign items to users.
 - [ ] Admins can see incoming borrowing requests.
   - [ ] Admins can accept/deny borrowing requests.
-- [ ] Admins can print QR codes for an item
+- [x] Admins can print QR codes for an item
 - [x] Admins can configure borrowing rules.
   - [x] Admins can specify how many items of a certain type Users are allowed to borrow without approval.
 - [ ] Admins can CRUD item types.
