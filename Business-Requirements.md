@@ -1,7 +1,7 @@
 - [x] Users can borrow an item from the Inventory.
   - [x] If one or more borrowing rule(s) is not met, a User can't borrow an item.
-- [ ] Users can submit a borrowing request for an item they can't borrow.
-- [ ] Users can view their outstanding/past borrowing requests
+- [x] Users can submit a borrowing request for an item they can't borrow.
+- [x] Users can view their outstanding/past borrowing requests
 - [x] Users can see all of their borrowed items.
 - [x] Users can search for an item.
 - [x] Users can filter items by one or more item type(s).
@@ -19,8 +19,8 @@ Admins can do everything that a User can, but also:
 - [x] Admins can filter items by one or more borrower(s).
 - [x] Admins can see ALL items (both borrowed and available).
 - [x] Admins can assign items to users.
-- [ ] Admins can see incoming borrowing requests.
-  - [ ] Admins can accept/deny borrowing requests.
+- [x] Admins can see incoming borrowing requests.
+  - [x] Admins can accept/deny borrowing requests.
 - [x] Admins can print QR codes for an item
 - [x] Admins can configure borrowing rules.
   - [x] Admins can specify how many items of a certain type Users are allowed to borrow without approval.
