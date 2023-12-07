@@ -1,9 +1,20 @@
+This document describes the basic features of the Spare Parts app. 
+
 # User Guide
+
+## Signing in
+
+Please use your `j.doe@vehikl` Google account when signing in.
 
 ## Item management
 
-- viewing available and borrowed items
-- how to borrow an item
+On the home page you will see 3 panels: Available Items, Borrowed Items and Borrowing Requests
+
+- "Available Items" describe the items that are available to be borrowed
+- "Borrowed Items" describe the items that you currently have in your posession
+- "Borrowing Requests" describe outstanding and completed borrowing requests, this section is discussed later in this document <TODO: link>
+
+### Borrowing an item
 - how to release an item
 
 ## Scanning a QR code
