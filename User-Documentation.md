@@ -12,13 +12,13 @@ On the home page you will see 3 panels: Available Items, Borrowed Items and Borr
 
 <TODO: screenshot>
 
-- "Available Items" describe the items that are available to be borrowed
+- "Inventory" describes the items that are available to be borrowed
 - "Borrowed Items" describe the items that you currently have in your posession
 - "Borrowing Requests" describe outstanding and completed borrowing requests, this section is discussed later in this document <TODO: link>
 
 ### Borrowing an item
 
-If you wish to borrow an item from the list of "Available Items":
+If you wish to borrow an item from the "Inventory" list:
 1. Click on ⋮ beside the item
 2. Select "Borrow"
 
@@ -51,13 +51,33 @@ If you have an item with a QR code and would like to find it in the app, you can
 
 ## Creating an item
 
+In order to add a new item into the system, click the "+" button at the bottom left of the screen and fill out all the required fields.
 
+<TODO: screenshot>
+
+<details>
+  <summary>Note: You can autogenerate the item's name by clicking a button on the right hand side of the field</summary>
+  
+  <TODO: video>
+</details>
+
+<details>
+  <summary>Note: Picking different types might produce different fields</summary>
+
+  <TODO: screenshot>
+</details>
 
 ## Borrowing requests
 
-### Submitting
+Admins might create borrowing rules for your workspace (ex. no more than 2 chairs, no more than 1 monitor). If you try to break the borrowing rule (ex. borrowing a 3rd chair or a 2nd monitor), the app will prompt you to submit a borrowing request. 
 
-### Removing a borrowing request
+After you submit a borrowing requests an Admin will review requests and either approve or deny it:
+- if the request is denied nothing happens
+- if the request is approved, you will be assigned as the current borrower of the item and the item will appear in your "Borrowed Items" list
+
+You can view your borrowing requests on the right side of the screen, where the top half represents your pending borrowing requests and the bottom half contains requests that have been already approved/denied.
+
+<img width="496" alt="image" src="https://github.com/vehikl/spare-parts/assets/25109066/c76b1e79-0f91-436c-b3b5-34e28ef8c469">
 
 # Admin Guide
 
