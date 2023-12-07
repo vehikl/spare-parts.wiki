@@ -18,7 +18,9 @@ On the home page you will see 3 panels: Available Items, Borrowed Items and Borr
 
 ### Borrowing an item
 
-If you wish to borrow an item from the list of "Available Items", click on ⋮ beside the item and select "Borrow"
+If you wish to borrow an item from the list of "Available Items":
+1. Click on ⋮ beside the item
+2. Select "Borrow"
 
 <TODO: screenshot>
 
@@ -30,9 +32,26 @@ If after borrowing an item you are presented with a confirmation dialog, that me
 
 ### Releasing an item
 
-## Scanning a QR code
+If you wish to return an item that you have previously borrowed:
+1. Click on ⋮ beside the item
+2. Select "Release"
+
+<TODO: screenshot>
+
+This will unassign you as the current borrower of this item and it will be removed from your "Borrowed Items" list.
+
+## Scanning a QR code (Android/iOS only)
+
+If you have an item with a QR code and would like to find it in the app, you can scan the QR code from the app:
+1. Click the QR code icon at the top right of the screen
+2. Aim at the QR code with your camera
+3. The app will open the appropriate item's page
+
+<TODO: screenshot>
 
 ## Creating an item
+
+
 
 ## Borrowing requests
 
