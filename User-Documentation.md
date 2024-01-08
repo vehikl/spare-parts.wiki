@@ -22,13 +22,11 @@ If you wish to borrow an item from the "Inventory" list:
 1. Click on ⋮ beside the item
 2. Select "Borrow"
 
-<TODO: screenshot>
+https://github.com/vehikl/spare-parts/assets/25109066/6621b4d8-915f-4e4c-be1d-d1ff03d37b45
 
 This will assign you as the current borrower of this item and you'll be able to see the item in your "Borrowed Items" list.
 
 If after borrowing an item you are presented with a confirmation dialog, that means that you are not able to borrow the item at this time and you can submit a borrowing request instead. More info on borrowing requests can be found [here](#borrowing-requests).
-
-<TODO: screenshot>
 
 ### Releasing an item
 
