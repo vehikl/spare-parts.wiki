@@ -10,7 +10,7 @@ Please use your `j.doe@vehikl` Google account when signing in.
 
 On the home page you will see 3 panels: Available Items, Borrowed Items and Borrowing Requests
 
-<TODO: screenshot>
+<img width="1624" alt="Screenshot 2024-01-08 at 5 01 49 PM" src="https://github.com/vehikl/spare-parts/assets/25109066/314a55bd-23f9-4add-8ae9-2bd35bb7bb36">
 
 - "Inventory" describes the items that are available to be borrowed
 - "Borrowed Items" describe the items that you currently have in your posession
