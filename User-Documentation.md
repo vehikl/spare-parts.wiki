@@ -34,7 +34,7 @@ If you wish to return an item that you have previously borrowed:
 1. Click on ⋮ beside the item
 2. Select "Release"
 
-<TODO: screenshot>
+https://github.com/vehikl/spare-parts/assets/25109066/fbe1f889-f29f-4d19-a433-b315c940be06
 
 This will unassign you as the current borrower of this item and it will be removed from your "Borrowed Items" list.
 
