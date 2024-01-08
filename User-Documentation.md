@@ -14,7 +14,7 @@ On the home page you will see 3 panels: Available Items, Borrowed Items and Borr
 
 - "Inventory" describes the items that are available to be borrowed
 - "Borrowed Items" describe the items that you currently have in your posession
-- "Borrowing Requests" describe outstanding and completed borrowing requests, this section is discussed later in this document <TODO: link>
+- "Borrowing Requests" describe outstanding and completed borrowing requests, this section is discussed [later in this document](#borrowing-requests)
 
 ### Borrowing an item
 
