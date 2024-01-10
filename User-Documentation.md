@@ -76,7 +76,7 @@ After you submit a borrowing request an Admin will review the request and either
 
 You can view your borrowing requests on the right side of the screen, where the top half represents your pending borrowing requests and the bottom half contains requests that have been already approved/denied.
 
-<img width="496" alt="image" src="https://github.com/vehikl/spare-parts/assets/25109066/c76b1e79-0f91-436c-b3b5-34e28ef8c469">
+<img width="494" alt="image" src="https://github.com/vehikl/spare-parts/assets/25109066/31ae48a1-8a4b-4de3-966b-61c03914f21f">
 
 # Admin Guide
 
@@ -96,7 +96,13 @@ You can view your borrowing requests on the right side of the screen, where the 
 
 ## Borrowing requests
 
+You can configure how many of each item type can be borrowed by each user "for free". If anyone exceeds the threshold, they would be required to submit a Borrowing request.
+
 https://github.com/vehikl/spare-parts/assets/25109066/c603f0fa-72e2-4d8c-ae5b-6f370d736e16
+
+You can accept or deny a borrowing request:
+
+https://github.com/vehikl/spare-parts/assets/25109066/a34cdd63-f954-45ea-a305-092e660b7fde
 
 ### Reviewing
 
