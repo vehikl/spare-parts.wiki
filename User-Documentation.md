@@ -96,14 +96,16 @@ You can view your borrowing requests on the right side of the screen, where the 
 
 ## Borrowing requests
 
+### Defining borrowing limitations
+
 You can configure how many of each item type can be borrowed by each user "for free". If anyone exceeds the threshold, they would be required to submit a Borrowing request.
 
 https://github.com/vehikl/spare-parts/assets/25109066/c603f0fa-72e2-4d8c-ae5b-6f370d736e16
 
-You can accept or deny a borrowing request:
-
-https://github.com/vehikl/spare-parts/assets/25109066/a34cdd63-f954-45ea-a305-092e660b7fde
-
 ### Reviewing
 
-### Defining borrowing limitations
+You can Approve or Deny a borrowing request:
+- if the request is denied nothing happens
+- if the request is approved, the user will be assigned as the current borrower of the item and the item will appear in their "Borrowed Items" list
+
+https://github.com/vehikl/spare-parts/assets/25109066/a34cdd63-f954-45ea-a305-092e660b7fde
