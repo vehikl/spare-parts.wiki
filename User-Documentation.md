@@ -45,13 +45,11 @@ If you have an item with a QR code and would like to find it in the app, you can
 2. Aim at the QR code with your camera
 3. The app will open the appropriate item's page
 
-<TODO: screenshot>
-
 ## Creating an item
 
-In order to add a new item into the system, click the "+" button at the bottom left of the screen and fill out all the required fields.
+In order to add a new item into the system, click the "+" button at the bottom of the screen and fill out all the required fields.
 
-<TODO: screenshot>
+<img width="530" alt="image" src="https://github.com/vehikl/spare-parts/assets/25109066/0587bd6f-fea8-46ec-927a-5e3b0a660955">
 
 <details>
   <summary>Note: You can autogenerate the item's name by clicking a button on the right hand side of the field</summary>
