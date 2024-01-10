@@ -54,13 +54,14 @@ In order to add a new item into the system, click the "+" button at the bottom o
 <details>
   <summary>Note: You can autogenerate the item's name by clicking a button on the right hand side of the field</summary>
   
-  <TODO: video>
+  https://github.com/vehikl/spare-parts/assets/25109066/c7b81774-2f66-452c-aca2-054f6755ed93
+
 </details>
 
 <details>
   <summary>Note: Picking different types might produce different fields</summary>
 
-  <TODO: screenshot>
+  <img width="532" alt="image" src="https://github.com/vehikl/spare-parts/assets/25109066/482a7d72-c76a-4bba-aeb0-45e2c34d90fc">
 </details>
 
 ## Borrowing requests
