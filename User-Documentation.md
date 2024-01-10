@@ -68,6 +68,8 @@ In order to add a new item into the system, click the "+" button at the bottom o
 
 Admins might create borrowing rules for your workspace (ex. no more than 2 chairs, no more than 1 monitor). If you try to break the borrowing rule (ex. borrowing a 3rd chair or a 2nd monitor), the app will prompt you to submit a borrowing request. 
 
+https://github.com/vehikl/spare-parts/assets/25109066/116391d5-7d3f-49d4-8ed2-d90ad6d9d3c2
+
 After you submit a borrowing requests an Admin will review requests and either approve or deny it:
 - if the request is denied nothing happens
 - if the request is approved, you will be assigned as the current borrower of the item and the item will appear in your "Borrowed Items" list
@@ -93,6 +95,8 @@ You can view your borrowing requests on the right side of the screen, where the 
 - how to print multiple items
 
 ## Borrowing requests
+
+https://github.com/vehikl/spare-parts/assets/25109066/c603f0fa-72e2-4d8c-ae5b-6f370d736e16
 
 ### Reviewing
 
