@@ -4,7 +4,7 @@ This document describes the basic features of the Spare Parts app.
 
 ## Signing in
 
-Please use your `j.doe@vehikl` Google account when signing in.
+Please use your `j.doe@vehikl.com` Google account when signing in.
 
 ## Item management
 
